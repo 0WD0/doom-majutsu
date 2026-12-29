@@ -26,7 +26,7 @@ Doom workspaces so Majutsu buffers behave like other real buffers.
 No changelog yet.
 
 * Installation
-[[id:01cffea4-3329-45e2-a892-95a384ab2338][Enable this module in your ~doom!~ block.]]
+Clone this repo to =$DOOMDIR/modules/tools/majutsu/=. [[id:01cffea4-3329-45e2-a892-95a384ab2338][Then, enable this module in your ~doom!~ block.]]
 
 #+begin_src emacs-lisp
 (doom!
